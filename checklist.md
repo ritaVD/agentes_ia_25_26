@@ -9,11 +9,11 @@
 - [x] Visual Studio Code
 
 ## Estructura del proyecto 
-- [] Crear carpera src
+- [x] Crear carpera src
 - [x] Crear la carpeta scripts
 - [x] Crear fichero package.json
 - [x] Crear el fichero .gitignore
-- [] He realidazo conexion con GitHub de este proyecto
+- [x] He realidazo conexion con GitHub de este proyecto
 
 
 ## Scripts de validación
