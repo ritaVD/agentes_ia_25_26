@@ -1,0 +1,16 @@
+# Gitignore sirve para indicar a git, que ficheros debe de hacer seguimiento 
+# y por tanto no subir a github
+
+# variables
+.env
+
+#Archivos del sistenma
+Thumbs.db
+.DS_Store
+
+#dependencias -
+node_modules/
+
+# carpetas build
+dist/
+build/
